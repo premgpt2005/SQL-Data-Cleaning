@@ -1,0 +1,12 @@
+| id | name           | age | department | salary  | join_date  | city          |
+| -- | -------------- | --- | ---------- | ------- | ---------- | ------------- |
+| 1  | Alice Smith    | 29  | HR         | 50000   | 2020-01-15 | New York      |
+| 2  | Bob Johnson    | 35  | Finance    | 62000   | 2019-11-03 | new york      |
+| 3  | Charlie Brown  |     | HR         | 48000   | 2021-06-22 | Los Angeles   |
+| 4  | Alice Smith    | 29  | HR         | 50000   | 2020-01-15 | New York      |
+| 5  | David Wilson   | 41  | Sales      | 75000   | 2018-03-09 | Boston        |
+| 6  | Emily Davis    | 38  | Finanace   | 69000   | 2017-12-01 | boston        |
+| 7  | Frank Miller   | 27  | HR         | NULL    | 2022-05-17 | San Francisco |
+| 8  | Grace Lee      | 30  | IT         | 54000   | 2020-10-30 | San Fransico  |
+| 9  | Henry Adams    | 33  | Sales      | 71000   | 2019-07-19 | Boston        |
+| 10 | Isabella Clark | 29  | HR         | 52000.0 | 2021/08/25 | New york      |
